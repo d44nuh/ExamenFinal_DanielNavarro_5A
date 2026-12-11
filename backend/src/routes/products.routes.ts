@@ -12,7 +12,7 @@ export class ProductRoutes {
 
         router.get('/', paginationValidator, validate, productController.getProducts);
         router.get('/:id', productIdValidator, validate, productController.getProductById);
-        router.post('/', createProductValidator, validate, productController.createProduct);
+        router.post('/', createProductValidator, validate, productController.createProduct);z
         router.put('/:id', productIdValidator, updateProductValidator, validate, productController.updateProductById);
         router.delete('/:id', productIdValidator, validate, productController.deleteProductById);
 
